@@ -1,0 +1,57 @@
+body{
+    background-color: blue;
+    position: relative;
+}
+@media (max-width: 600px){
+    .menu{
+        flex-direction: column;
+        align-items: center;
+    }
+
+}
+.caja1, .caja2{
+    background-color: skyblue;
+    margin: 20px;
+    padding: 20px;
+}
+.caja2 a{
+    background-color: blue;
+    border-radius: 20px;
+    padding: 10px;
+    position: relative;
+    display: block;
+    width: 20%;
+    text-align: center;
+}
+body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: linear-gradient(135deg, #23a6d5, #23d5ab);
+      font-family: Arial, sans-serif;
+    }
+
+button {
+    padding: 15px 30px;
+    font-size: 18px;
+    background-color: #ffffff;
+    color: #23a6d5;
+    border: 2px solid #ffffff;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    margin: 20px;
+}
+
+button:hover {
+      background-color: #23a6d5;
+      color: white;
+      border-color: white;
+      transform: scale(1.05);
+}
+
+button:active {
+      transform: scale(0.98);
+}

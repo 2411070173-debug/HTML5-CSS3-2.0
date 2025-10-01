@@ -1,0 +1,54 @@
+
+html, body {
+  
+  height: 90%;
+  margin: 10px;
+  padding: 10px;
+  box-sizing: border-box;
+}
+.nav ul a{
+  text-decoration: none;
+}
+
+.header .nav ul a{
+  background-color: rgb(103, 176, 227);
+  width: 10%;
+  text-align: center;
+  border-radius: 20px;
+  margin: 20px;
+  padding: 10px;
+  border: 2px solid rgb(42, 17, 201);
+  justify-content:space-around;
+}
+@media (min-width: 30em) and (orientation: landscape) {
+  /* … */
+}
+/*celular*/
+@media (max-width: 336px){
+
+body{background: rgb(67, 200, 233);}
+
+}
+
+/*tablet*/
+@media (min-width: 768px) {
+
+body { background: lightgreen; }
+
+}
+/*pc*/
+@media (min-width: 1024px) {
+
+body { background: lightcoral; }
+
+}
+@media(max-width: 607px){
+  body{background: rgb(67, 200, 233);}
+  .nav ul il a{
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+}
