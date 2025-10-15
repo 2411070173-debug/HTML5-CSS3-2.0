@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Correo JS</title>
+
+    <link rel="stylesheet" href="StyleCorreoJS.css" />
+  </head>
+  <body>
+    <div class="div">
+      <h1><a href="index.html">Inicio</a></h1>
+    </div>
+    <form id="form">
+      <div class="field">
+        <label for="name">Para:</label>
+        <input type="text" name="name" id="name" />
+      </div>
+      <div class="field">
+        <label for="from_name">De:</label>
+        <input type="text" name="from_name" id="from_name" />
+      </div>
+      <div class="field">
+        <label for="from_email">Su email:</label>
+        <input type="text" name="from_email" id="from_email" />
+      </div>
+      <div class="field">
+        <label for="from_password">Su contraseña:</label>
+        <input type="text" name="from_password" id="from_password" />
+      </div>
+      <div class="field">
+        <label for="message">Mensaje:</label>
+        <input type="text" name="message" id="message" />
+      </div>
+      <div class="field">
+        <label for="title">Titulo del Mensaje:</label>
+        <input type="text" name="title" id="title" />
+      </div>
+      <div class="field">
+        <label for="email">Email del receptor:</label>
+        <input type="text" name="email" id="email" />
+      </div>
+
+      <input type="submit" id="button" value="Enviar" />
+    </form>
+
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
+    ></script>
+
+    <script type="text/javascript">
+      emailjs.init("-Z0yEetJhUbxMrIWW");
+    </script>
+
+    <script src="JavaScript.js"></script>
+  </body>
+</html>
